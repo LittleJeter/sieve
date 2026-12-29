@@ -1,0 +1,132 @@
+{
+  "SV-POL-001": {
+    "positive": {
+      "in_kev": true,
+      "effective_exposure": "internet_facing",
+      "has_compensating_control": false,
+      "runtime_loaded": true
+    },
+    "negative": {
+      "in_kev": true,
+      "effective_exposure": "internet_facing",
+      "has_compensating_control": true,
+      "runtime_loaded": true
+    }
+  },
+  "SV-POL-002": {
+    "positive": {
+      "in_kev": true,
+      "kev_ransomware_use": "Known",
+      "effective_exposure": "internal",
+      "mission_critical_or_pci": true
+    },
+    "negative": {
+      "in_kev": false,
+      "kev_ransomware_use": null,
+      "effective_exposure": "internal",
+      "mission_critical_or_pci": true
+    }
+  },
+  "SV-POL-003": {
+    "positive": {
+      "in_kev": true,
+      "effective_exposure": "internet_facing",
+      "has_compensating_control": true
+    },
+    "negative": {
+      "in_kev": true,
+      "effective_exposure": "internet_facing",
+      "has_compensating_control": false
+    }
+  },
+  "SV-POL-004": {
+    "positive": {
+      "in_kev": false,
+      "epss_score": 0.42,
+      "effective_exposure": "internet_facing",
+      "automatable": true,
+      "runtime_loaded": true
+    },
+    "negative": {
+      "in_kev": false,
+      "epss_score": 0.02,
+      "effective_exposure": "internet_facing",
+      "automatable": true,
+      "runtime_loaded": true
+    }
+  },
+  "SV-POL-005": {
+    "positive": {
+      "epss_status": "epss_unscored",
+      "epss_score": null,
+      "cvss_score": 8.6,
+      "effective_exposure": "internet_facing"
+    },
+    "negative": {
+      "epss_status": "scored",
+      "epss_score": 0.002,
+      "cvss_score": 8.6,
+      "effective_exposure": "internet_facing"
+    }
+  },
+  "SV-POL-006": {
+    "positive": {
+      "exposure_assumed": true,
+      "cvss_score": 8.6
+    },
+    "negative": {
+      "exposure_assumed": false,
+      "cvss_score": 8.6
+    }
+  },
+  "SV-POL-007": {
+    "positive": {
+      "in_kev": false,
+      "effective_exposure": "internal",
+      "runtime_loaded": false
+    },
+    "negative": {
+      "in_kev": false,
+      "effective_exposure": "internal",
+      "runtime_loaded": true
+    }
+  },
+  "SV-POL-008": {
+    "positive": {
+      "in_kev": false,
+      "cvss_score": 9.8,
+      "epss_score": 0.0019,
+      "effective_exposure": "internal"
+    },
+    "negative": {
+      "in_kev": false,
+      "cvss_score": 9.8,
+      "epss_score": 0.35,
+      "effective_exposure": "internal"
+    }
+  },
+  "SV-POL-009": {
+    "positive": {
+      "scanner_count": 3,
+      "cvss_score": 10.0,
+      "effective_exposure": "internet_facing",
+      "in_kev": true
+    },
+    "negative": {
+      "scanner_count": 1,
+      "cvss_score": 10.0,
+      "effective_exposure": "internet_facing",
+      "in_kev": true
+    }
+  },
+  "SV-POL-010": {
+    "positive": {
+      "is_overdue": true,
+      "ssvc_tier": "Act"
+    },
+    "negative": {
+      "is_overdue": false,
+      "ssvc_tier": "Act"
+    }
+  }
+}

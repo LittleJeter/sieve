@@ -1,0 +1,19 @@
+id: SV-POL-004
+name: High-EPSS Automatable Network Exploit on Internet Edge
+status: stable
+ssvc_outcome: Attend
+sla_days: 30
+mitre_attack:
+  tactic: Initial Access
+  technique: T1190
+description: >-
+  Prioritizes non-KEV vulnerabilities with >= 15% 30-day exploitation probability (EPSS)
+  that are network-automatable (AV:N/AC:L/PR:N/UI:N) on internet-facing services.
+conditions:
+  in_kev: false
+  epss_min: 0.15
+  effective_exposure: internet_facing
+  automatable: true
+  runtime_loaded: true
+recommended_action: >-
+  Remediate ahead of routine CVSS backlog before weaponized scanning reaches mass exploitation.

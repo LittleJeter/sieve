@@ -1,0 +1,18 @@
+id: SV-POL-010
+name: Overdue Act or Attend Remediation SLA Breach
+status: stable
+ssvc_outcome: Act
+sla_days: 7
+mitre_attack:
+  tactic: Impact
+  technique: T1486
+description: >-
+  Flags Act (7d) and Attend (30d) findings that have exceeded their remediation deadline
+  measured from first-seen timestamp without scan-verified closure.
+conditions:
+  is_overdue: true
+  ssvc_tier_in:
+    - Act
+    - Attend
+recommended_action: >-
+  Escalate to service owner VP or attach dual-control risk exception if non-KEV/internal.

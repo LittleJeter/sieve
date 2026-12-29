@@ -1,0 +1,38 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: sieve
+      POSTGRES_PASSWORD: ${SIEVE_DB_PASSWORD:-sieve_local_dev}
+      POSTGRES_DB: sieve
+    volumes:
+      - sieve_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U sieve -d sieve"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: ./backend
+    environment:
+      SIEVE_ENV: ${SIEVE_ENV:-development}
+      SIEVE_DATABASE_URL: postgresql+psycopg://sieve:${SIEVE_DB_PASSWORD:-sieve_local_dev}@db:5432/sieve
+      SIEVE_API_KEYS_JSON: ${SIEVE_API_KEYS_JSON:-}
+    ports:
+      - "8040:8040"
+    depends_on:
+      db:
+        condition: service_healthy
+
+  ui:
+    build:
+      context: ./frontend
+    ports:
+      - "3040:8080"
+    depends_on:
+      - api
+
+volumes:
+  sieve_pgdata:

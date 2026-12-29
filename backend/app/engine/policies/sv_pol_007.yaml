@@ -1,0 +1,17 @@
+id: SV-POL-007
+name: Dormant Non-Runtime Image Dependency Noise Filter
+status: stable
+ssvc_outcome: Track
+sla_days: 180
+mitre_attack:
+  tactic: Execution
+  technique: T1203
+description: >-
+  Deprioritizes non-KEV vulnerabilities in base-image packages that are never loaded at
+  runtime on internal workloads, eliminating wasted patch cycles.
+conditions:
+  in_kev: false
+  effective_exposure: internal
+  runtime_loaded: false
+recommended_action: >-
+  Clear opportunistically during next scheduled base container image refresh.

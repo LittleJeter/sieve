@@ -1,0 +1,19 @@
+id: SV-POL-001
+name: CISA KEV on Unprotected Internet-Facing Runtime Asset
+status: stable
+ssvc_outcome: Act
+sla_days: 7
+mitre_attack:
+  tactic: Initial Access
+  technique: T1190
+description: >-
+  Forces immediate 7-day Act remediation when an actively exploited CISA KEV vulnerability
+  is loaded at runtime on an internet-facing asset without a verified CVE-specific WAF or
+  segmentation rule.
+conditions:
+  in_kev: true
+  effective_exposure: internet_facing
+  has_compensating_control: false
+  runtime_loaded: true
+recommended_action: >-
+  Patch package to fixed version within 7 days or apply emergency virtual patch rule at edge WAF.

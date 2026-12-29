@@ -1,0 +1,128 @@
+{
+  "CVE-2021-44228": {
+    "cvss": 10.0,
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "automatable": true,
+    "title": "Apache Log4j2 JNDI Lookup Remote Code Execution (Log4Shell)"
+  },
+  "CVE-2021-45046": {
+    "cvss": 9.0,
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "automatable": false,
+    "title": "Apache Log4j2 Thread Context Lookup RCE"
+  },
+  "CVE-2023-4966": {
+    "cvss": 9.4,
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:L",
+    "automatable": true,
+    "title": "Citrix NetScaler Session Token Memory Disclosure (Citrix Bleed)"
+  },
+  "CVE-2023-34362": {
+    "cvss": 9.8,
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "automatable": true,
+    "title": "Progress MOVEit Transfer Unauthenticated SQL Injection RCE"
+  },
+  "CVE-2024-3400": {
+    "cvss": 10.0,
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "automatable": true,
+    "title": "Palo Alto PAN-OS GlobalProtect Telemetry Command Injection"
+  },
+  "CVE-2023-22527": {
+    "cvss": 10.0,
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H",
+    "automatable": true,
+    "title": "Atlassian Confluence OGNL Template Injection RCE"
+  },
+  "CVE-2023-4863": {
+    "cvss": 8.8,
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:H/I:H/A:H",
+    "automatable": false,
+    "title": "libwebp Huffman Coding Heap Buffer Overflow"
+  },
+  "CVE-2022-22965": {
+    "cvss": 9.8,
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "automatable": true,
+    "title": "Spring Framework ClassLoader RCE (Spring4Shell)"
+  },
+  "CVE-2023-44487": {
+    "cvss": 7.5,
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "automatable": true,
+    "title": "HTTP/2 Rapid Reset Stream Cancellation DoS"
+  },
+  "CVE-2024-6387": {
+    "cvss": 8.1,
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "automatable": false,
+    "title": "OpenSSH Server Signal Handler Race Condition (regreSSHion)"
+  },
+  "CVE-2022-0778": {
+    "cvss": 9.8,
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "automatable": true,
+    "title": "OpenSSL BN_mod_sqrt() Infinite Loop / Certificate Parsing Flaw"
+  },
+  "CVE-2023-0286": {
+    "cvss": 7.4,
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:N/UI:N/S:U/C:H/I:N/A:H",
+    "automatable": false,
+    "title": "OpenSSL X.400 Address Type Confusion in CRL Verification"
+  },
+  "CVE-2023-38545": {
+    "cvss": 9.8,
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "automatable": false,
+    "title": "curl SOCKS5 Proxy Heap Buffer Overflow"
+  },
+  "CVE-2023-45853": {
+    "cvss": 9.8,
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "automatable": true,
+    "title": "MiniZip in zlib Integer Overflow Heap Corruption"
+  },
+  "CVE-2024-47195": {
+    "cvss": 8.6,
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:L/A:L",
+    "automatable": true,
+    "title": "Newly Disclosed Webhook Relay Auth Token Bypass (EPSS Pending)"
+  },
+  "CVE-2024-2961": {
+    "cvss": 8.8,
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H",
+    "automatable": false,
+    "title": "glibc iconv() ISO-2022-CN-EXT Out-of-Bounds Write"
+  },
+  "CVE-2024-21626": {
+    "cvss": 8.6,
+    "vector": "CVSS:3.1/AV:L/AC:L/PR:N/UI:R/S:C/C:H/I:H/A:H",
+    "automatable": false,
+    "title": "runc WORKDIR File Descriptor Leak Container Escape"
+  },
+  "CVE-2023-45803": {
+    "cvss": 4.2,
+    "vector": "CVSS:3.1/AV:N/AC:H/PR:H/UI:N/S:U/C:H/I:N/A:N",
+    "automatable": false,
+    "title": "Python urllib3 Request Body Not Stripped After Redirect"
+  },
+  "CVE-2022-42003": {
+    "cvss": 7.5,
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H",
+    "automatable": true,
+    "title": "Jackson Databind Deep Wrapper Array Resource Exhaustion"
+  },
+  "CVE-2024-24790": {
+    "cvss": 9.8,
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H",
+    "automatable": true,
+    "title": "Go net/netip IsPrivate IPv4-Mapped IPv6 Misclassification"
+  },
+  "CVE-2024-45337": {
+    "cvss": 9.1,
+    "vector": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:N",
+    "automatable": true,
+    "title": "golang.org/x/crypto/ssh ServerCallback Misuse Auth Bypass"
+  }
+}

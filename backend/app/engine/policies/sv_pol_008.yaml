@@ -1,0 +1,18 @@
+id: SV-POL-008
+name: High-CVSS Low-EPSS Internal Backlog De-Escalation
+status: stable
+ssvc_outcome: Track
+sla_days: 180
+mitre_attack:
+  tactic: Execution
+  technique: T1203
+description: >-
+  Identifies "paper Criticals" (CVSS >= 9.0 but EPSS < 1% and not in CISA KEV) on internal
+  hosts so analysts focus on exploited edge exposures instead of CVSS inflation.
+conditions:
+  in_kev: false
+  cvss_min: 9.0
+  epss_max: 0.01
+  effective_exposure: internal
+recommended_action: >-
+  Bundle into quarterly dependency hygiene sprint rather than emergency change tickets.

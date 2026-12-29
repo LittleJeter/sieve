@@ -1,0 +1,16 @@
+id: SV-POL-006
+name: Unclassified Shadow Asset Exposure Escalation
+status: stable
+ssvc_outcome: Attend
+sla_days: 30
+mitre_attack:
+  tactic: Discovery
+  technique: T1046
+description: >-
+  Flags high-severity findings on assets with unknown network exposure (`exposure_assumed`),
+  forcing internet-facing treatment until asset ownership and ingress rules are verified.
+conditions:
+  exposure_assumed: true
+  cvss_min: 7.0
+recommended_action: >-
+  Classify asset ingress posture in CMDB and patch exposed packages under internet-facing SLA.

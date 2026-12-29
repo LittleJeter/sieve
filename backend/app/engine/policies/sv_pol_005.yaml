@@ -1,0 +1,17 @@
+id: SV-POL-005
+name: Unscored EPSS Conservative Risk Floor Guard
+status: stable
+ssvc_outcome: Attend
+sla_days: 30
+mitre_attack:
+  tactic: Initial Access
+  technique: T1190
+description: >-
+  Prevents newly published high-severity CVEs lacking an EPSS score (`epss_unscored`) from
+  silently falling into low-priority queues by holding them at a conservative PoC floor.
+conditions:
+  epss_status: epss_unscored
+  cvss_min: 7.0
+  effective_exposure: internet_facing
+recommended_action: >-
+  Treat as potentially exploitable until FIRST publishes initial EPSS telemetry or patch immediately.

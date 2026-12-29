@@ -1,0 +1,18 @@
+id: SV-POL-003
+name: Verified Compensating Control Downgrade (Never Delete)
+status: stable
+ssvc_outcome: Attend
+sla_days: 30
+mitre_attack:
+  tactic: Initial Access
+  technique: T1190
+description: >-
+  Downgrades internet-facing CISA KEV findings one tier from Act to Attend when an active,
+  CVE-specific WAF virtual patch or mTLS segmentation control is verified, keeping the
+  underlying vulnerability visible until patched.
+conditions:
+  in_kev: true
+  effective_exposure: internet_facing
+  has_compensating_control: true
+recommended_action: >-
+  Keep WAF virtual patch active in block mode and remediate underlying package within 30 days.

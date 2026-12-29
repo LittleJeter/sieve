@@ -1,0 +1,18 @@
+id: SV-POL-009
+name: Multi-Scanner High-Severity Edge Corroboration
+status: stable
+ssvc_outcome: Act
+sla_days: 7
+mitre_attack:
+  tactic: Initial Access
+  technique: T1190
+description: >-
+  Highlights high-severity internet-facing findings independently corroborated by two or
+  more distinct scanners (e.g., Trivy + Grype or Nessus), ruling out single-scanner false positives.
+conditions:
+  scanner_count_min: 2
+  cvss_min: 8.5
+  effective_exposure: internet_facing
+  in_kev: true
+recommended_action: >-
+  Proceed directly to patch deployment; multi-scanner corroboration confirms package presence.

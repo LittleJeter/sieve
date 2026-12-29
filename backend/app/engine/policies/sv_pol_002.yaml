@@ -1,0 +1,18 @@
+id: SV-POL-002
+name: Ransomware-Linked KEV on Internal Regulated Workload
+status: stable
+ssvc_outcome: Attend
+sla_days: 30
+mitre_attack:
+  tactic: Lateral Movement
+  technique: T1210
+description: >-
+  Elevates internal findings to Attend (30d) when CISA catalogs active ransomware usage
+  and the host processes PCI/PII or mission-critical workloads.
+conditions:
+  in_kev: true
+  kev_ransomware_use: Known
+  effective_exposure: internal
+  mission_critical_or_pci: true
+recommended_action: >-
+  Schedule priority patch in next maintenance cycle and verify east-west segmentation rules.
