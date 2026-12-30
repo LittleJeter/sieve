@@ -1,5 +1,7 @@
 # Sieve — Vulnerability, CISA KEV & SSVC Exposure Console
 
+[![CI](https://github.com/LittleJeter/sieve/actions/workflows/ci.yml/badge.svg)](https://github.com/LittleJeter/sieve/actions/workflows/ci.yml)
+
 > *"The scanner says we have 1,240 findings. Which 7 do we actually fix this week, who owns each upgrade, and why?"*
 
 **Sieve** is a deterministic Vulnerability Management & CISA KEV Exposure Console built for Security Analysts and Vulnerability Management teams. It ingests raw **Trivy JSON**, **Grype JSON**, and **Tenable Nessus CSV** reports, collapses cross-scanner duplicates, enriches every CVE offline against **CISA KEV**, **FIRST EPSS**, and **CVSS v3.1**, and grades real-world urgency through the **4-step CISA SSVC Decision Tree** (`Act` 7d / `Attend` 30d / `Track*` 90d / `Track` 180d) — with zero LLMs in the scoring or governance path.
